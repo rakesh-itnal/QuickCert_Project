@@ -41,3 +41,29 @@ yarn-error.log*
 next-env.d.ts
 
 /src/generated/prisma
+
+
+# Python runtime files
+__pycache__/
+*.py[cod]
+
+# Local SQLite / development databases and journals
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Runtime data created by the HITL backend
+/backend/data/uploads/
+/backend/data/blueprints/
+/backend/data/generated/
+
+# Local certificate-generation output and scratch files
+/intelligent_certificate_filler/output/
+/intelligent_certificate_filler/temp/
+
+# Local logs and coverage data
+*.log
+.coverage
+htmlcov/
+.pytest_cache/
